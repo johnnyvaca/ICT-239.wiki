@@ -1,1 +1,4 @@
-Welcome to the ICT-239 wiki!
+Cours ICT-239
+
+1. ARCHITECURE LAMP
+![nom de l'image](architecture Lamp.png)
